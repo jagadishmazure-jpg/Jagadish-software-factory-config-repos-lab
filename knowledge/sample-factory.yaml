@@ -1,0 +1,11 @@
+name: northharvest-factory
+version: "1.0"
+environment: dev
+repositories:
+  - name: northharvest-orders
+    permissions: [read, write_branch, open_pr]
+  - name: northharvest-docs
+    permissions: [read, comment]
+gates:
+  quality_threshold: 0.8
+  require_human_review: true
